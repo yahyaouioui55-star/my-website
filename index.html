@@ -118,7 +118,7 @@ button{font:inherit}.sky{position:fixed;inset:0;pointer-events:none;overflow:hid
 for(let i=0;i<115;i++){const s=document.createElement('span');s.className='star';s.textContent=Math.random()>.5?'✦':'·';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.fontSize=(Math.random()*12+5)+'px';s.style.setProperty('--d',(2+Math.random()*4)+'s');s.style.setProperty('--delay',(-Math.random()*5)+'s');document.getElementById('sky').appendChild(s)}
 function floating(){const e=document.createElement('span');e.className='floating';e.textContent=Math.random()>.5?'♡':'✧';e.style.left=Math.random()*100+'%';e.style.fontSize=(14+Math.random()*17)+'px';e.style.animationDuration=(8+Math.random()*7)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),16000)}setInterval(floating,1250);
 function showScreen(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'})}
-const enterBtn=document.getElementById('enterBtn'),reveal=document.getElementById('welcomeReveal'),aww=document.getElementById('awwBtn');enterBtn.addEventListener('click',()=>{reveal.classList.remove('hidden');aww.classList.remove('hidden');enterBtn.classList.add('hidden')});aww.addEventListener('click',()=>showScreen('journey'));
+const enterBtn=document.getElementById('enterBtn'),reveal=document.getElementById('welcomeReveal'),aww=document.getElementById('awwBtn');enterBtn.addEventListener('click',()=>{startMusic();reveal.classList.remove('hidden');aww.classList.remove('hidden');enterBtn.classList.add('hidden')});aww.addEventListener('click',()=>showScreen('journey'));
 let currentStage=0;function updateJourney(){document.querySelectorAll('.step').forEach((el,i)=>{el.classList.toggle('current',i===currentStage);el.classList.toggle('done',i<currentStage)});document.getElementById('progressBar').style.width=(currentStage/4*100)+'%';document.querySelectorAll('.stage').forEach((el,i)=>el.classList.toggle('active',i===currentStage));}
 function completeStage(n){currentStage=n+1;updateJourney();if(currentStage===4){document.getElementById('progressBar').style.width='100%';document.getElementById('finalUnlock').classList.remove('hidden')}}
 // Memory match game
@@ -129,7 +129,26 @@ document.getElementById('startCatch').addEventListener('click',()=>{document.get
 let caught=0,catchTimer=null,spawnTimer=null,gameRunning=false;const area=document.getElementById('catchArea');function endCatch(){if(!gameRunning)return;gameRunning=false;clearInterval(catchTimer);clearInterval(spawnTimer);area.innerHTML='';document.getElementById('catchNote').textContent=caught>=7?'You did it! Seven stars for you! ⭐':'Time is up! Press start to try again.';document.getElementById('catchStart').textContent=caught>=7?'Stars collected!':'Try again';if(caught>=7){document.getElementById('memoryNote').textContent='Both games completed! You earned your next star.';document.getElementById('startCatch').textContent='Games complete ✓';document.getElementById('startCatch').disabled=true;if(document.getElementById('continueMemories'))return;const done=document.createElement('button');done.id='continueMemories';done.className='btn';done.textContent='Continue to the memories →';done.style.display='block';done.style.margin='20px auto';done.onclick=()=>completeStage(0);document.getElementById('stage0').appendChild(done)}}
 document.getElementById('catchStart').addEventListener('click',()=>{if(gameRunning)return;caught=0;gameRunning=true;area.innerHTML='';document.getElementById('catchScore').textContent='Stars: 0 / 7';document.getElementById('catchNote').textContent='15 seconds — catch as many as you can!';let time=15;catchTimer=setInterval(()=>{time--;if(time<=0)endCatch()},1000);spawnTimer=setInterval(()=>{if(!gameRunning)return;const s=document.createElement('button');s.className='catch-star';s.textContent='⭐';s.style.left=(4+Math.random()*84)+'%';s.style.top=(5+Math.random()*72)+'%';s.onclick=()=>{if(!gameRunning)return;caught++;document.getElementById('catchScore').textContent=`Stars: ${caught} / 7`;s.remove();if(caught>=7)endCatch()};area.appendChild(s);setTimeout(()=>s.remove(),1600)},650)});
 // Photo viewer
-function showPhoto(src){document.getElementById('lightboxImg').src=src;document.getElementById('lightbox').classList.add('open')}function closePhoto(){document.getElementById('lightbox').classList.remove('open')}
+function showPhoto(src){
+  const matchingImage=[...document.querySelectorAll('.gallery img')].find(img=>img.getAttribute('src')===src);
+  if(matchingImage && (!matchingImage.complete || matchingImage.naturalWidth===0)){
+    showToast('Add the photo file next to this HTML page first ♡');return;
+  }
+  document.getElementById('lightboxImg').src=src;
+  document.getElementById('lightbox').classList.add('open');
+}
+function closePhoto(){document.getElementById('lightbox').classList.remove('open')}
+function showToast(message){const t=document.createElement('div');t.className='toast';t.textContent=message;document.body.appendChild(t);setTimeout(()=>t.remove(),2600)}
+// Replace broken-image icons with a graceful visual placeholder until real photos are added.
+document.querySelectorAll('.gallery img').forEach(img=>{
+  img.addEventListener('error',()=>{
+    img.style.display='none';
+    const placeholder=document.createElement('div');
+    placeholder.style.cssText='height:190px;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;color:#6b4b79;background:linear-gradient(145deg,#f5dced,#e6d9fa);font:600 13px Cairo,sans-serif;';
+    placeholder.textContent='Add your photo here ♡';
+    img.insertAdjacentElement('afterend',placeholder);
+  },{once:true});
+});
 // Letters
 const letters=[
 "Happy birthday, Ghoufou! I hope your day is full of laughter, sweet surprises, and all the little things that make you happy. You deserve so many beautiful days. ♡",
@@ -200,7 +219,7 @@ function stopMusic(){
   musicToggle.textContent='♫ Play music';musicToggle.setAttribute('aria-pressed','false');
 }
 musicToggle.addEventListener('click',async()=>{if(musicOn)stopMusic();else await startMusic();});
-// Attempt immediately. If autoplay is blocked, the first interaction starts the music.
+// Attempt immediately. Browsers may block sound until the visitor interacts; the welcome button also starts it.
 startMusic().then(playing=>{
   if(!playing){
     const unlock=async(event)=>{if(event && event.target===musicToggle)return;if(await startMusic()){
