@@ -11,6 +11,15 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:#fff;background:radial-gradient(ellipse at 20% 15%,#49356f 0,transparent 38%),radial-gradient(ellipse at 85% 80%,#603a72 0,transparent 35%),linear-gradient(145deg,#100d25,#25183e 55%,#3d254e);font-family:'Cormorant Garamond',serif;overflow-x:hidden}
 button{font:inherit}.sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}.star{position:absolute;color:#fff4dc;animation:twinkle var(--d) ease-in-out infinite alternate;animation-delay:var(--delay)}@keyframes twinkle{from{opacity:.18;transform:scale(.65)}to{opacity:1;transform:scale(1.35)}}.cloud{position:fixed;width:260px;height:130px;border-radius:50%;filter:blur(65px);opacity:.16;pointer-events:none;background:#b48be8;animation:drift 15s ease-in-out infinite alternate}.cloud.a{left:-100px;bottom:8%}.cloud.b{right:-110px;top:25%;background:#ef9bc9;animation-delay:-6s}@keyframes drift{to{transform:translate(65px,-35px)}}
 .moon{position:fixed;right:8%;top:7%;font-size:clamp(38px,7vw,68px);color:var(--gold);filter:drop-shadow(0 0 22px #ffe3b8);z-index:1;pointer-events:none}.screen{position:relative;z-index:2;min-height:100svh;display:none;align-items:center;justify-content:center;padding:34px 18px 70px}.screen.active{display:flex;animation:fade .8s ease}@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}.wrap{width:min(920px,100%);margin:auto;text-align:center}.eyebrow{font-size:12px;letter-spacing:4px;color:#e6c9f5;text-transform:uppercase}.hero-name{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(68px,14vw,120px);line-height:1.12;color:#ffe2f1;text-shadow:0 0 15px #e9b5f5,0 0 42px #b96ee0;margin:20px 0 8px}.sub{font-size:19px;letter-spacing:2px;color:#e2cfee}.arabic{font-family:'Cairo',sans-serif;color:#f7dff0;line-height:2;font-size:16px}.date{letter-spacing:5px;font-size:14px;color:#efcce9;margin:28px 0 32px}.btn{border:1px solid #f2d3ef;border-radius:40px;padding:14px 28px;background:linear-gradient(120deg,#f4cce5,#cbb5ef);color:#342044;box-shadow:0 0 25px #d79ce955;cursor:pointer;transition:.25s;font-size:16px}.btn:hover{transform:translateY(-3px);box-shadow:0 0 35px #e8b9f6}.btn.secondary{background:transparent;color:#f5e5fa;border-color:#bca4d8;box-shadow:none}.btn:disabled{opacity:.35;cursor:not-allowed;transform:none}.intro-copy{max-width:560px;margin:18px auto 0;color:#f4e6f4;font-size:20px;line-height:1.7}.hidden{display:none!important}.panel{width:min(760px,100%);padding:clamp(22px,5vw,42px);border:1px solid #ffffff27;border-radius:28px;background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.035));box-shadow:0 18px 65px #08051555;backdrop-filter:blur(14px)}h2{font-weight:500;font-size:clamp(34px,7vw,54px);margin:12px 0;color:#ffe2f1}h3{font-size:27px;font-weight:500;color:#f7dff2;margin:8px 0}.muted{color:var(--muted);font-size:18px;line-height:1.6}.journey-top{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:22px}.progress{height:7px;background:#ffffff20;border-radius:20px;overflow:hidden;margin:18px 0 26px}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#e9b7e4,#ffe6b6);transition:width .5s}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:25px 0}.step{border:1px solid #ffffff25;border-radius:18px;padding:17px 8px;background:#ffffff08;color:#d8c6e7;opacity:.48}.step.done{opacity:1;border-color:#e9c5ef;background:#ffffff15}.step.current{opacity:1;box-shadow:0 0 22px #d99ee955;border-color:#f4cce9}.step .emoji{font-size:27px;display:block;margin-bottom:8px}.step small{display:block;font-size:13px}.stage{display:none;text-align:left;margin-top:20px}.stage.active{display:block;animation:fade .6s ease}.stage p{font-size:19px;line-height:1.65;color:#f0e3f4}.center{text-align:center}.game-grid{display:grid;grid-template-columns:repeat(4,minmax(55px,1fr));gap:10px;max-width:430px;margin:22px auto}.memory-card{aspect-ratio:1;border:1px solid #eed2f1;border-radius:15px;background:linear-gradient(145deg,#76538f,#3a2b5c);color:#fff;font-size:clamp(24px,6vw,36px);cursor:pointer;transition:.2s}.memory-card.matched{background:#654d70;border-color:#f8dfbd;opacity:.72}.game-note{min-height:28px;text-align:center;color:#f7d7ee;font-family:'Cairo',sans-serif;font-size:14px}.catch-area{height:250px;position:relative;overflow:hidden;border:1px solid #ffffff30;border-radius:20px;background:radial-gradient(circle at 50% 50%,#74548b55,transparent 65%),#130f2a88;margin:20px 0}.catch-star{position:absolute;border:0;background:none;color:#ffe8a9;font-size:30px;cursor:pointer;filter:drop-shadow(0 0 10px #ffe7ad);animation:pop .3s ease}@keyframes pop{from{transform:scale(.3)}to{transform:scale(1)}}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:14px;margin:22px 0}.photo-card{background:#fff8f2;padding:9px 9px 17px;border-radius:5px;transform:rotate(var(--rot));box-shadow:0 8px 25px #08051555;cursor:pointer;transition:.25s}.photo-card:hover{transform:rotate(0) translateY(-5px) scale(1.025)}.photo-card img{width:100%;height:190px;object-fit:cover;display:block}.photo-card span{display:block;color:#4b345b;font-family:'Cairo',sans-serif;font-size:12px;padding-top:10px}.lightbox{position:fixed;inset:0;background:#090714ed;z-index:20;display:none;align-items:center;justify-content:center;padding:20px}.lightbox.open{display:flex}.lightbox img{max-width:min(90vw,650px);max-height:80vh;object-fit:contain;border:8px solid #fff8f2}.lightbox button{position:absolute;top:18px;right:22px}.letters{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:13px;margin:22px 0}.letter{padding:20px 14px;border:1px solid #ffffff30;border-radius:18px;background:#ffffff0b;cursor:pointer;color:#fff;transition:.25s}.letter:hover{background:#ffffff18;transform:translateY(-3px)}.letter .env{font-size:34px}.letter p{font-family:'Cairo',sans-serif;font-size:13px;color:#dfc9ed}.letter-body{min-height:100px;padding:20px;border-radius:18px;background:#ffffff12;color:#ffe5f2;font-size:20px;line-height:1.7}.cake{font-size:100px;filter:drop-shadow(0 0 20px #f7c9e7);margin:12px}.candles{font-size:28px;letter-spacing:9px;color:#ffe6a9}.wish-result{font-family:'Cairo',sans-serif;color:#ffe3f1;line-height:2;margin-top:15px}.secret-box{font-size:100px;cursor:pointer;filter:drop-shadow(0 0 28px #e9b5f5);transition:.4s}.secret-box:hover{transform:scale(1.08) rotate(-5deg)}.final-note{font-family:'Cairo',sans-serif;line-height:2.1;font-size:17px;color:#f9e9f4;text-align:center}.final-note em{font-family:'Cormorant Garamond',serif;font-size:24px;color:#ffe0f0}.footer{position:fixed;bottom:12px;left:0;right:0;text-align:center;color:#bfa9d2;font-size:11px;letter-spacing:2px;z-index:4;pointer-events:none}.floating{position:fixed;bottom:-35px;z-index:1;color:#f7c9e8;opacity:.55;animation:floatup linear forwards;pointer-events:none}@keyframes floatup{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.age-counter{width:min(650px,100%);margin:24px auto 28px;padding:18px 18px 15px;border:1px solid #f4d8ef55;border-radius:22px;background:linear-gradient(135deg,#ffffff13,#ffffff06);box-shadow:0 12px 40px #09051855,inset 0 0 25px #e9b5f511;backdrop-filter:blur(12px)}
+.age-heading{font-family:'Cairo',sans-serif;font-size:11px;letter-spacing:2px;color:#f4d5ed;margin-bottom:14px}
+.age-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}
+.age-unit{padding:10px 4px;border:1px solid #ffffff20;border-radius:13px;background:#160f2d88;min-width:0}
+.age-unit strong{display:block;font-family:'Cormorant Garamond',serif;font-size:clamp(24px,5vw,38px);font-weight:600;color:#ffe6b6;line-height:1.15;font-variant-numeric:tabular-nums}
+.age-unit span{display:block;font-family:'Cairo',sans-serif;font-size:9px;letter-spacing:1px;color:#dfc8ed;margin-top:5px}
+.age-caption{font-family:'Cairo',sans-serif;font-size:11px;color:#d9c1e8;margin-top:12px}
+@media(max-width:420px){.age-counter{padding:14px 9px}.age-grid{gap:5px}.age-unit{padding:9px 2px}.age-unit span{font-size:8px;letter-spacing:.3px}}.utility-bar{position:fixed;right:16px;bottom:24px;z-index:15;display:flex;gap:9px}.utility-btn{border:1px solid #f3d8f0;background:#24183dcc;color:#ffe8f7;border-radius:30px;padding:10px 15px;backdrop-filter:blur(10px);cursor:pointer;box-shadow:0 5px 22px #08051555}.utility-btn:hover{background:#684a7d}.back-stage{margin:18px 8px 0}.toast{position:fixed;left:50%;bottom:82px;transform:translateX(-50%);z-index:30;background:#f6d9ed;color:#342044;padding:10px 18px;border-radius:30px;font-family:'Cairo',sans-serif;font-size:13px;box-shadow:0 5px 25px #0005;animation:fade  .3s ease}.confetti{position:fixed;top:-20px;z-index:25;pointer-events:none;animation:confettiFall 3.5s linear forwards}@keyframes confettiFall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 @media(max-width:560px){.steps{grid-template-columns:repeat(2,1fr)}.step{padding:13px 5px}.photo-card img{height:170px}.moon{right:5%;top:3%}.screen{padding-top:70px}.footer{font-size:9px}}
 </style></head>
 <body>
@@ -22,6 +31,17 @@ button{font:inherit}.sky{position:fixed;inset:0;pointer-events:none;overflow:hid
  <div class="sub">YOU ARE MY FAVORITE STAR ✨</div>
  <p class="arabic">اليوم العالم يحتفل بأجمل نجمة فيه ♡<br>استعدّي، لقد خبّأت لكِ شيئًا جميلًا!</p>
  <div class="date">DECEMBER 07 · YOUR SPECIAL DAY</div>
+ <div class="age-counter" aria-live="off">
+  <div class="age-heading">A STAR WAS BORN ON DECEMBER 7, 2010 ✨</div>
+  <div class="age-grid" id="ageCounter">
+   <div class="age-unit"><strong id="ageYears">—</strong><span>YEARS</span></div>
+   <div class="age-unit"><strong id="ageDays">—</strong><span>DAYS</span></div>
+   <div class="age-unit"><strong id="ageHours">—</strong><span>HOURS</span></div>
+   <div class="age-unit"><strong id="ageMinutes">—</strong><span>MINUTES</span></div>
+   <div class="age-unit"><strong id="ageSeconds">—</strong><span>SECONDS</span></div>
+  </div>
+  <div class="age-caption">Every second since your first hello to the world ♡</div>
+ </div>
  <button class="btn" id="enterBtn">Enter My Little Universe ♡</button>
  <p class="intro-copy hidden" id="welcomeReveal">Hey Ghofrane! 💗<br>هل أنتِ مستعدة لمغامرة صغيرة؟<br>هذا العالم الصغير صُنع خصيصًا لكِ.<br><span style="font-style:italic">And guess what... the best is yet to come! ✨</span></p>
  <div style="margin-top:20px"><button class="btn hidden" id="awwBtn">Aww, Happy Birthday! 💗</button></div>
@@ -29,12 +49,12 @@ button{font:inherit}.sky{position:fixed;inset:0;pointer-events:none;overflow:hid
 
 <!-- JOURNEY HUB -->
 <section class="screen" id="journey"><div class="wrap panel">
- <div class="journey-top"><span class="eyebrow">GHOUFO'S ADVENTURE</span><span class="muted" style="font-size:15px">A journey made for you ♡</span></div>
+ <div class="journey-top"><span class="eyebrow">GHOUFOU'S ADVENTURE</span><span class="muted" style="font-size:15px">A journey made for you ♡</span></div>
  <h2>Your little journey begins...</h2><p class="arabic">كل محطة تخبّئ لكِ شيئًا صغيرًا، خذي وقتك واستمتعي بكل لحظة ✨</p>
  <div class="progress"><span id="progressBar"></span></div>
  <div class="steps" id="steps">
   <div class="step current" data-step="0"><span class="emoji">🎮</span><b>Play Zone</b><small>Two little games</small></div>
-  <div class="step" data-step="1"><span class="emoji">📸</span><b>Memories</b><small>Little Ghoufo</small></div>
+  <div class="step" data-step="1"><span class="emoji">📸</span><b>Memories</b><small>Little Ghoufou</small></div>
   <div class="step" data-step="2"><span class="emoji">💌</span><b>Letters</b><small>Open with care</small></div>
   <div class="step" data-step="3"><span class="emoji">🌙</span><b>Make a Wish</b><small>Your special day</small></div>
  </div>
@@ -44,9 +64,9 @@ button{font:inherit}.sky{position:fixed;inset:0;pointer-events:none;overflow:hid
   <div class="center" style="margin-top:12px"><button class="btn secondary" id="startCatch" disabled>Next: Catch the Stars ✨</button></div>
   <div id="catchGame" class="hidden"><h3 class="center">Catch 7 Stars ⭐</h3><p class="center">Tap the stars before they disappear!</p><div class="center muted" id="catchScore">Stars: 0 / 7</div><div class="catch-area" id="catchArea"></div><div class="game-note" id="catchNote">Press Start when you're ready.</div><div class="center"><button class="btn" id="catchStart">Start catching</button></div></div>
  </div>
- <div id="stage1" class="stage"><h3>Little Ghoufo, Big Dreams 📸</h3><p>From those little smiles to the lovely person you are today... every version of you deserves to be celebrated. ♡</p>
+ <div id="stage1" class="stage"><h3>Little Ghoufou, Big Dreams 📸</h3><p>From those little smiles to the lovely person you are today... every version of you deserves to be celebrated. ♡</p>
   <div class="gallery">
-   <div class="photo-card" style="--rot:-2deg" onclick="showPhoto('ghofrane-3.png')"><img src="ghofrane-3.png" alt="Ghofrane as a child"><span>Little Ghoufo ♡</span></div>
+   <div class="photo-card" style="--rot:-2deg" onclick="showPhoto('ghofrane-3.png')"><img src="ghofrane-3.png" alt="Ghofrane as a child"><span>Little Ghoufou ♡</span></div>
    <div class="photo-card" style="--rot:2deg" onclick="showPhoto('ghofrane-4.png')"><img src="ghofrane-4.png" alt="A childhood memory"><span>A tiny smile, a big memory</span></div>
    <div class="photo-card" style="--rot:-1deg" onclick="showPhoto('ghofrane-5.png')"><img src="ghofrane-5.png" alt="A childhood photo"><span>Forever adorable ✨</span></div>
    <div class="photo-card" style="--rot:2deg" onclick="showPhoto('ghofrane-1.png')"><img src="ghofrane-1.png" alt="Ghofrane today"><span>Today's beautiful star</span></div>
@@ -62,7 +82,7 @@ button{font:inherit}.sky{position:fixed;inset:0;pointer-events:none;overflow:hid
   </div><div class="letter-body" id="letterBody">Choose an envelope to reveal its message ♡</div>
   <div class="center" style="margin-top:18px"><button class="btn" id="lettersDone" disabled onclick="completeStage(2)">I've read them all ♡</button></div>
  </div>
- <div id="stage3" class="stage"><h3>Make a Wish, Ghoufo 🌙</h3><p class="center">Take a little moment, close your eyes, and make a wish. Then tap the candles to blow them out.</p>
+ <div id="stage3" class="stage"><h3>Make a Wish, Ghoufou 🌙</h3><p class="center">Take a little moment, close your eyes, and make a wish. Then tap the candles to blow them out.</p>
   <div class="center"><div class="cake">🎂</div><div class="candles" id="candles">🕯️ 🕯️ 🕯️</div><button class="btn" id="blowBtn">Blow the candles ✨</button><div class="wish-result" id="wishResult"></div></div>
   <div class="center" style="margin-top:20px"><button class="btn hidden" id="finalUnlock" onclick="showScreen('finale')">One last little surprise 🎁</button></div>
  </div>
@@ -74,9 +94,9 @@ button{font:inherit}.sky{position:fixed;inset:0;pointer-events:none;overflow:hid
  <p class="muted">A tiny gift, waiting just for you.</p>
  <button class="secret-box" id="giftBox" aria-label="Open the secret gift">🎁</button>
  <div id="finalMessage" class="hidden">
-  <h2>Happy Birthday, Ghoufo! ♡</h2>
+  <h2>Happy Birthday, Ghoufou! ♡</h2>
   <div class="gallery" style="max-width:520px;margin:18px auto">
-   <div class="photo-card" style="--rot:-2deg"><img src="ghofrane-3.png" alt="Little Ghoufo"></div>
+   <div class="photo-card" style="--rot:-2deg"><img src="ghofrane-3.png" alt="Little Ghoufou"></div>
    <div class="photo-card" style="--rot:2deg"><img src="ghofrane-1.png" alt="Ghofrane"></div>
    <div class="photo-card" style="--rot:-1deg"><img src="ghofrane-5.png" alt="Ghofrane memory"></div>
   </div>
@@ -84,7 +104,7 @@ button{font:inherit}.sky{position:fixed;inset:0;pointer-events:none;overflow:hid
    I hope you always have a reason to smile, and that life brings you all the happiness you deserve.<br>
    I hope you stay in my life for a long, long time. I look forward to every little moment, and I truly hope that one day we finally get to meet and create memories together, face to face.<br><br>
    <em>We haven't met yet, but since January 2025, you've been part of some of my happiest moments.</em><br><br>
-   Happy birthday, Ghoufo. I hope your days are always as lovely as your smile. 💜<br><br>
+   Happy birthday, Ghoufou. I hope your days are always as lovely as your smile. 💜<br><br>
    <span style="font-size:14px;color:#d8c2e9">A little universe, made just for you. ♡</span>
   </div>
  </div>
@@ -92,6 +112,7 @@ button{font:inherit}.sky{position:fixed;inset:0;pointer-events:none;overflow:hid
 
 <div class="lightbox" id="lightbox" onclick="closePhoto()"><button class="btn secondary" onclick="closePhoto()">Close ✕</button><img id="lightboxImg" src="" alt="Ghofrane memory"></div>
 <div class="footer">A LITTLE UNIVERSE, MADE WITH CARE ♡</div>
+<div class="utility-bar"><button class="utility-btn" id="musicToggle" type="button" aria-pressed="false">♫ Play music</button><button class="utility-btn" id="backButton" type="button">← Back</button></div>
 <script>
 // Star field
 for(let i=0;i<115;i++){const s=document.createElement('span');s.className='star';s.textContent=Math.random()>.5?'✦':'·';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.fontSize=(Math.random()*12+5)+'px';s.style.setProperty('--d',(2+Math.random()*4)+'s');s.style.setProperty('--delay',(-Math.random()*5)+'s');document.getElementById('sky').appendChild(s)}
@@ -105,18 +126,123 @@ const symbols=['🌙','🌸','⭐','🦋'];let deck=[...symbols,...symbols].sort
 function flip(b){if(lock||b.classList.contains('matched')||b===first)return;b.textContent=b.dataset.symbol;if(!first){first=b;return}lock=true;if(first.dataset.symbol===b.dataset.symbol){first.classList.add('matched');b.classList.add('matched');first=null;matches++;lock=false;if(matches===4){document.getElementById('memoryNote').textContent='Perfect! You found every pair 💜';document.getElementById('startCatch').disabled=false}}else{const prev=first;first=null;setTimeout(()=>{prev.textContent='?';b.textContent='?';lock=false},750)}}
 document.getElementById('startCatch').addEventListener('click',()=>{document.getElementById('catchGame').classList.remove('hidden');document.getElementById('catchGame').scrollIntoView({behavior:'smooth',block:'center'})});
 // Catch stars game
-let caught=0,catchTimer=null,spawnTimer=null,gameRunning=false;const area=document.getElementById('catchArea');function endCatch(){gameRunning=false;clearInterval(catchTimer);clearInterval(spawnTimer);area.innerHTML='';document.getElementById('catchNote').textContent=caught>=7?'You did it! Seven stars for you! ⭐':'Time is up! Press start to try again.';document.getElementById('catchStart').textContent=caught>=7?'Stars collected!':'Try again';if(caught>=7){document.getElementById('memoryNote').textContent='Both games completed! You earned your next star.';document.getElementById('startCatch').textContent='Games complete ✓';document.getElementById('startCatch').disabled=true;const done=document.createElement('button');done.className='btn';done.textContent='Continue to the memories →';done.style.display='block';done.style.margin='20px auto';done.onclick=()=>completeStage(0);document.getElementById('stage0').appendChild(done)}}
+let caught=0,catchTimer=null,spawnTimer=null,gameRunning=false;const area=document.getElementById('catchArea');function endCatch(){if(!gameRunning)return;gameRunning=false;clearInterval(catchTimer);clearInterval(spawnTimer);area.innerHTML='';document.getElementById('catchNote').textContent=caught>=7?'You did it! Seven stars for you! ⭐':'Time is up! Press start to try again.';document.getElementById('catchStart').textContent=caught>=7?'Stars collected!':'Try again';if(caught>=7){document.getElementById('memoryNote').textContent='Both games completed! You earned your next star.';document.getElementById('startCatch').textContent='Games complete ✓';document.getElementById('startCatch').disabled=true;if(document.getElementById('continueMemories'))return;const done=document.createElement('button');done.id='continueMemories';done.className='btn';done.textContent='Continue to the memories →';done.style.display='block';done.style.margin='20px auto';done.onclick=()=>completeStage(0);document.getElementById('stage0').appendChild(done)}}
 document.getElementById('catchStart').addEventListener('click',()=>{if(gameRunning)return;caught=0;gameRunning=true;area.innerHTML='';document.getElementById('catchScore').textContent='Stars: 0 / 7';document.getElementById('catchNote').textContent='15 seconds — catch as many as you can!';let time=15;catchTimer=setInterval(()=>{time--;if(time<=0)endCatch()},1000);spawnTimer=setInterval(()=>{if(!gameRunning)return;const s=document.createElement('button');s.className='catch-star';s.textContent='⭐';s.style.left=(4+Math.random()*84)+'%';s.style.top=(5+Math.random()*72)+'%';s.onclick=()=>{if(!gameRunning)return;caught++;document.getElementById('catchScore').textContent=`Stars: ${caught} / 7`;s.remove();if(caught>=7)endCatch()};area.appendChild(s);setTimeout(()=>s.remove(),1600)},650)});
 // Photo viewer
 function showPhoto(src){document.getElementById('lightboxImg').src=src;document.getElementById('lightbox').classList.add('open')}function closePhoto(){document.getElementById('lightbox').classList.remove('open')}
 // Letters
 const letters=[
-"Happy birthday, Ghoufo! I hope your day is full of laughter, sweet surprises, and all the little things that make you happy. You deserve so many beautiful days. ♡",
+"Happy birthday, Ghoufou! I hope your day is full of laughter, sweet surprises, and all the little things that make you happy. You deserve so many beautiful days. ♡",
 "Just a little reminder: you are special, your smile matters, and I hope you never forget how much light you bring into the days of the people around you. ✨",
 "I hope life brings you closer to every dream you have. And I hope it saves a lovely day for us too — the day we finally meet and make a memory in person. 💜"
 ];let opened=new Set();function openLetter(i){document.getElementById('letterBody').textContent=letters[i];opened.add(i);if(opened.size===3)document.getElementById('lettersDone').disabled=false}
 // Birthday wish
-let blown=false;document.getElementById('blowBtn').addEventListener('click',()=>{if(blown)return;blown=true;document.getElementById('candles').textContent='♡  ♡  ♡';document.getElementById('wishResult').textContent='May all your wishes find their way to you. May you always be happy, Ghoufo. Happy birthday! ✨';document.getElementById('blowBtn').disabled=true;document.getElementById('finalUnlock').classList.remove('hidden')});
+let blown=false;document.getElementById('blowBtn').addEventListener('click',()=>{if(blown)return;blown=true;document.getElementById('candles').textContent='♡  ♡  ♡';document.getElementById('wishResult').textContent='May all your wishes find their way to you. May you always be happy, Ghoufou. Happy birthday! ✨';document.getElementById('blowBtn').disabled=true;document.getElementById('finalUnlock').classList.remove('hidden')});
 // Secret finale
 document.getElementById('giftBox').addEventListener('click',()=>{document.getElementById('giftBox').classList.add('hidden');document.getElementById('finalMessage').classList.remove('hidden')});
+
+// Live age counter: elapsed calendar years plus remaining days, hours, minutes and seconds.
+const birthDate = new Date(2010, 11, 7, 0, 0, 0); // Local time: December 7, 2010.
+const pad2 = value => String(value).padStart(2, '0');
+function updateAgeCounter(){
+  const now = new Date();
+  if(now < birthDate){
+    ['ageYears','ageDays','ageHours','ageMinutes','ageSeconds'].forEach(id=>document.getElementById(id).textContent='0');
+    return;
+  }
+  let years = now.getFullYear() - birthDate.getFullYear();
+  const anniversary = new Date(birthDate);
+  anniversary.setFullYear(birthDate.getFullYear() + years);
+  if(anniversary > now) years--;
+  const lastBirthday = new Date(birthDate);
+  lastBirthday.setFullYear(birthDate.getFullYear() + years);
+  let remaining = Math.floor((now - lastBirthday) / 1000);
+  const days = Math.floor(remaining / 86400); remaining %= 86400;
+  const hours = Math.floor(remaining / 3600); remaining %= 3600;
+  const minutes = Math.floor(remaining / 60);
+  const seconds = remaining % 60;
+  document.getElementById('ageYears').textContent=years;
+  document.getElementById('ageDays').textContent=days;
+  document.getElementById('ageHours').textContent=pad2(hours);
+  document.getElementById('ageMinutes').textContent=pad2(minutes);
+  document.getElementById('ageSeconds').textContent=pad2(seconds);
+}
+updateAgeCounter();
+setInterval(updateAgeCounter,1000);
+
+// Gentle original synthesized lullaby. Try autoplay on load; browsers may require a user gesture.
+let audioCtx=null, musicLoop=null, musicOn=false, noteIndex=0;
+const melody=[261.63,329.63,392.00,329.63,293.66,349.23,440.00,349.23];
+function playSoftNote(){
+  if(!audioCtx||!musicOn)return;
+  const now=audioCtx.currentTime;
+  const osc=audioCtx.createOscillator(), gain=audioCtx.createGain();
+  osc.type='sine'; osc.frequency.value=melody[noteIndex%melody.length];
+  gain.gain.setValueAtTime(0.0001,now);
+  gain.gain.exponentialRampToValueAtTime(0.025,now+.15);
+  gain.gain.exponentialRampToValueAtTime(0.0001,now+1.25);
+  osc.connect(gain); gain.connect(audioCtx.destination);
+  osc.start(now); osc.stop(now+1.3); noteIndex++;
+}
+const musicToggle=document.getElementById('musicToggle');
+async function startMusic(){
+  try{
+    if(!audioCtx) audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+    if(audioCtx.state==='suspended') await audioCtx.resume();
+    if(audioCtx.state!=='running') return false;
+    if(!musicOn){musicOn=true;playSoftNote();musicLoop=setInterval(playSoftNote,1050);}
+    musicToggle.textContent='♫ Pause music'; musicToggle.setAttribute('aria-pressed','true');
+    return true;
+  }catch(error){return false;}
+}
+function stopMusic(){
+  musicOn=false;clearInterval(musicLoop);musicLoop=null;
+  musicToggle.textContent='♫ Play music';musicToggle.setAttribute('aria-pressed','false');
+}
+musicToggle.addEventListener('click',async()=>{if(musicOn)stopMusic();else await startMusic();});
+// Attempt immediately. If autoplay is blocked, the first interaction starts the music.
+startMusic().then(playing=>{
+  if(!playing){
+    const unlock=async(event)=>{if(event && event.target===musicToggle)return;if(await startMusic()){
+      ['pointerdown','keydown','touchstart'].forEach(type=>document.removeEventListener(type,unlock));
+    }};
+    ['pointerdown','keydown','touchstart'].forEach(type=>document.addEventListener(type,unlock,{passive:true}));
+  }
+});
+
+// Keep the experience considerate: pause the soundtrack when the tab is hidden.
+let resumeAfterVisibility=false;
+document.addEventListener('visibilitychange',async()=>{if(document.hidden){resumeAfterVisibility=musicOn;if(musicOn)stopMusic();}else if(resumeAfterVisibility){resumeAfterVisibility=false;await startMusic();}});
+
+// A simple back control: return to the previous journey stage, or the welcome screen.
+document.getElementById('backButton').addEventListener('click',()=>{
+  const active=document.querySelector('.screen.active');
+  if(active&&active.id==='finale'){showScreen('journey');currentStage=3;updateJourney();return;}
+  if(active&&active.id==='journey'){
+    if(currentStage>0){currentStage--;updateJourney();}
+    else showScreen('welcome');
+  }else showScreen('welcome');
+});
+
+// Small celebration when the final gift is opened.
+function launchConfetti(){
+  const pieces=['✦','♡','✧','★','❀'];
+  for(let i=0;i<42;i++){
+    const piece=document.createElement('span');piece.className='confetti';piece.textContent=pieces[Math.floor(Math.random()*pieces.length)];
+    piece.style.left=Math.random()*100+'%';piece.style.fontSize=(12+Math.random()*20)+'px';piece.style.animationDelay=(Math.random()*.8)+'s';
+    piece.style.color=['#ffe6b6','#f8d9ed','#d9c1f4','#ffffff'][i%4];document.body.appendChild(piece);setTimeout(()=>piece.remove(),4500);
+  }
+}
+const originalGiftHandler=document.getElementById('giftBox').onclick;
+// Replace the original click listener with an enhanced reveal and celebration.
+const giftBox=document.getElementById('giftBox');
+giftBox.replaceWith(giftBox.cloneNode(true));
+document.getElementById('giftBox').addEventListener('click',()=>{
+  document.getElementById('giftBox').classList.add('hidden');
+  document.getElementById('finalMessage').classList.remove('hidden');launchConfetti();
+});
+
+// Keyboard support for the photo lightbox.
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePhoto();});
+
 </script></body></html>
